@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026年12月4日",
+    "fetched_at": "10:32",
+    "scanned": 86,
+    "articles": [
+      {
+        "id": "2026年12月4日-1",
+        "tags": [
+          "オートバックス"
+        ],
+        "time": "",
+        "title": "オートバックス・モビリティモール、中古車強化の新業態店を全国展開　用品やサービス入庫にも誘引、5年後に全国10店へ",
+        "url": "https://www.netdenjd.com/archives/715480",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-2",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "日本メーカー4社の2026年11月米国新車販売、3カ月ぶりに減少　車両価格高騰やローン長期化の影響続く",
+        "url": "https://www.netdenjd.com/archives/715461",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-3",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "国交省、自動運転レベル4の普及へ方向性を取りまとめ　事故報告やベンダーへのリコールなどを法整備",
+        "url": "https://www.netdenjd.com/archives/715512",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-4",
+        "tags": [
+          "リビルト"
+        ],
+        "time": "",
+        "title": "〈ターゲット2030　持続可能な未来へ〉青木自動車販売整備（埼玉県加須市）　リビルト部品を積極活用　品質は新品に匹敵",
+        "url": "https://www.netdenjd.com/archives/714671",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-5",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "JVCケンウッド、第一交通とアルコールインターロックの実証　タクシーの飲酒運転防止に役立て",
+        "url": "https://www.netdenjd.com/archives/715065",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-6",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "日産、「自動運転モビリティサービス」車両を2020年代後半にも無人化へ　遠隔監視もAIで効率化",
+        "url": "https://www.netdenjd.com/archives/715500",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-7",
+        "tags": [
+          "リサイクル"
+        ],
+        "time": "",
+        "title": "自動車リサイクルの近松商会、厚労省のグッドキャリア企業アワードで大賞",
+        "url": "https://www.netdenjd.com/archives/714302",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-8",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈マーケット最前線〉中部地区の新車ディーラー、大規模商業施設への常設展示場出店進む",
+        "url": "https://www.netdenjd.com/archives/714514",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-9",
+        "tags": [
+          "オリックス"
+        ],
+        "time": "",
+        "title": "オリックス自動車、ヤナセとレンタカーサービス　オリックスレンタカー6拠点で輸入車9車種",
+        "url": "https://www.netdenjd.com/archives/715117",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月4日-10",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "2026年11月の国内新車販売、登録車8カ月ぶり減で含軽もマイナス　減税効果低下が影響か",
+        "url": "https://www.netdenjd.com/archives/715071",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月3日",
     "fetched_at": "20:58",
     "scanned": 85,
@@ -2963,124 +3070,6 @@
         "time": "",
         "title": "中国地区の2026年4～9月新車販売、3年ぶりのプラスに",
         "url": "https://www.netdenjd.com/archives/704938",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年10月22日",
-    "fetched_at": "23:58",
-    "scanned": 103,
-    "articles": [
-      {
-        "id": "2026年10月22日-1",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "スタンレー電気、10分の1サイズの小型LiDAR実用化へ　自動運転普及見据え数年内に",
-        "url": "https://www.netdenjd.com/archives/705047",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-2",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "米エヌビディア、欧州で自動車業界との連携拡大　自動運転基盤の提供など",
-        "url": "https://www.netdenjd.com/archives/705355",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-3",
-        "tags": [
-          "自動運転",
-          "タクシー"
-        ],
-        "time": "",
-        "title": "中国ポニー、日本の複数地域で自動運転タクシー検討　MKと意見交換足掛かりに",
-        "url": "https://www.netdenjd.com/archives/705346",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-4",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "東京工科大、自動運転バスの出発式　12月25日まで八王子駅と商業施設間で運行",
-        "url": "https://www.netdenjd.com/archives/704758",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-5",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "ティアフォー、ミュンヘン工科大と自動運転システム研究拠点を開設",
-        "url": "https://www.netdenjd.com/archives/704784",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-6",
-        "tags": [
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "〈語録〉日本自動車リサイクル機構（JAERA）　石井浩道代表理事",
-        "url": "https://www.netdenjd.com/archives/705376",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-7",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "中国地区の2026年4～9月新車販売、3年ぶりのプラスに",
-        "url": "https://www.netdenjd.com/archives/704938",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-8",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "〈会見概要〉自工会記者会見　自動運転での協調へ「技術は世界で負けていない」",
-        "url": "https://www.netdenjd.com/archives/697868",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-9",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "埼玉県の2026年度上期新車販売、前年同期比5％増",
-        "url": "https://www.netdenjd.com/archives/704979",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-10",
-        "tags": [
-          "東京海上"
-        ],
-        "time": "",
-        "title": "東京海上日動、熊本県内ディーラーと協力し地元企業の脱炭素経営促進",
-        "url": "https://www.netdenjd.com/archives/704129",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月22日-11",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "九州・沖縄地区2026年度上期新車販売、2年連続前年上回る　登録車はプラス",
-        "url": "https://www.netdenjd.com/archives/704436",
         "summary": ""
       }
     ]

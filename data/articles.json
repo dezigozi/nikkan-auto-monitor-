@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026年12月8日",
+    "fetched_at": "07:00",
+    "scanned": 96,
+    "articles": [
+      {
+        "id": "2026年12月8日-1",
+        "tags": [
+          "オートバックス"
+        ],
+        "time": "",
+        "title": "オートバックスセブン、ECサイトの会員情報漏えいか　氏名やアドレスなど約3.8万人分",
+        "url": "https://www.netdenjd.com/archives/715696",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-2",
+        "tags": [
+          "オートバックス"
+        ],
+        "time": "",
+        "title": "オートバックス・モビリティモール、中古車強化の新業態店を全国展開　用品やサービス入庫にも誘引、5年後に全国10店へ",
+        "url": "https://www.netdenjd.com/archives/715480",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-3",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "AMDとウェイモ、ロボタクシーの運行高度化に向けてパートナーシップ　組み込みプロセッサー採用でリアルタイム性能拡張",
+        "url": "https://www.netdenjd.com/archives/715991",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-4",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "ティアフォーとコマツ、自動運転ダンプトラックを共同開発へ　2027年の実用化目指す",
+        "url": "https://www.netdenjd.com/archives/715994",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-5",
+        "tags": [
+          "リサイクル"
+        ],
+        "time": "",
+        "title": "環境展示会「エコプロ」で自動車の環境対応紹介、リサイクル事業者もアップサイクル品PR",
+        "url": "https://www.netdenjd.com/archives/715684",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-6",
+        "tags": [
+          "リサイクル"
+        ],
+        "time": "",
+        "title": "自動車リサイクルの近松商会、厚労省のグッドキャリア企業アワードで大賞",
+        "url": "https://www.netdenjd.com/archives/714302",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-7",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈マーケット最前線〉中部地区の新車ディーラー、大規模商業施設への常設展示場出店進む",
+        "url": "https://www.netdenjd.com/archives/714514",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-8",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈2026年11月の国内新車販売台数とブランド別シェア〉",
+        "url": "https://www.netdenjd.com/archives/715741",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-9",
+        "tags": [
+          "ロータス"
+        ],
+        "time": "",
+        "title": "ロータス静岡が12月例会、地区会や委員会が活動報告",
+        "url": "https://www.netdenjd.com/archives/715693",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月8日-10",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "2026年11月の新車販売ランキング、ヤリスが2カ月連続トップ　N-BOXは低調で2位",
+        "url": "https://www.netdenjd.com/archives/715746",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月7日",
     "fetched_at": "02:18",
     "scanned": 97,
@@ -2996,104 +3103,6 @@
       },
       {
         "id": "2026年10月28日-11",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "自販連岡山、新車大商談会「カーコロシアム2026」を開催",
-        "url": "https://www.netdenjd.com/archives/705436",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年10月27日",
-    "fetched_at": "00:15",
-    "scanned": 97,
-    "articles": [
-      {
-        "id": "2026年10月27日-1",
-        "tags": [
-          "NGP"
-        ],
-        "time": "",
-        "title": "NGP、中古自動車部品を使用した世界初のカーボンクレジット　CO2換算で4883トン発行",
-        "url": "https://www.netdenjd.com/archives/705740",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-2",
-        "tags": [
-          "タクシー"
-        ],
-        "time": "",
-        "title": "全国ハイヤー・タクシー連合会、優良乗務員50人を表彰　人命救助など「善行」が25人",
-        "url": "https://www.netdenjd.com/archives/705786",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-3",
-        "tags": [
-          "デンソー"
-        ],
-        "time": "",
-        "title": "デンソーと豊田自動織機、トラックへの自動荷役を開始　インバーターを生産するデンソー安城製作所で",
-        "url": "https://www.netdenjd.com/archives/705767",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-4",
-        "tags": [
-          "ドライブレコーダー"
-        ],
-        "time": "",
-        "title": "パイオニア、ルームミラー装着型のドライブレコーダー発売　純正ミラー交換型とバンド固定型を用意",
-        "url": "https://www.netdenjd.com/archives/705743",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-5",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "トムトム、地域の交通環境に対応する自動運転システムを開発　ディープルートと共同で",
-        "url": "https://www.netdenjd.com/archives/705593",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-6",
-        "tags": [
-          "NGP",
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "NGPが40周年記念式典、創業の福岡で　自動車リサイクル関連300人参加",
-        "url": "https://www.netdenjd.com/archives/705800",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-7",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "西日本三菱、自販連岡山県支部主催の新車商談会で新型「パジェロ」を県内初披露",
-        "url": "https://www.netdenjd.com/archives/705433",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-8",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "〈会見概要〉自工会記者会見　自動運転での協調へ「技術は世界で負けていない」",
-        "url": "https://www.netdenjd.com/archives/697868",
-        "summary": ""
-      },
-      {
-        "id": "2026年10月27日-9",
         "tags": [
           "新車"
         ],

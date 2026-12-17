@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026年12月17日",
+    "fetched_at": "01:43",
+    "scanned": 100,
+    "articles": [
+      {
+        "id": "2026年12月17日-1",
+        "tags": [
+          "リース",
+          "ナルネット"
+        ],
+        "time": "",
+        "title": "ナルネットコミュニケーションズ、リース車両の整備委託の待ち時間が5年間で1.5倍　受け入れ能力に上限も",
+        "url": "https://www.netdenjd.com/archives/717928",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-2",
+        "tags": [
+          "リース",
+          "三菱オートリース"
+        ],
+        "time": "",
+        "title": "三菱オートリース、法人リースの与信業務に生成AI　三菱総研と共同開発、社員の業務負担軽減へ",
+        "url": "https://www.netdenjd.com/archives/718757",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-3",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "三菱電機と京都大研究グループ、自動運転車の安定した遠隔操作技術を開発　確率制御理論を適用",
+        "url": "https://www.netdenjd.com/archives/718748",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-4",
+        "tags": [
+          "オートバックス"
+        ],
+        "time": "",
+        "title": "オートバックス・モビリティモール立ち上げ　中古車軸に「用品＋α」の形態目指し　車販2032年度に15万台達成へ",
+        "url": "https://www.netdenjd.com/archives/716103",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-5",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "DMP、イタリアの自動運転企業と協業　測量データから高精度地図を作成",
+        "url": "https://www.netdenjd.com/archives/718743",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-6",
+        "tags": [
+          "リサイクル"
+        ],
+        "time": "",
+        "title": "NPO法人JARA、アジア自動車環境フォーラムで連携強化呼び掛け　リサイクルの知見を世界に発信",
+        "url": "https://www.netdenjd.com/archives/716932",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-7",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "大阪タクシーセンター、指導主任者研修会開く　運転者の資質高め輸送サービス向上図る",
+        "url": "https://www.netdenjd.com/archives/717728",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月17日-8",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "2026年11月中部地区新車販売、5.1％減の6万5473台",
+        "url": "https://www.netdenjd.com/archives/718418",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月16日",
     "fetched_at": "09:27",
     "scanned": 98,
@@ -2751,166 +2840,6 @@
       },
       {
         "id": "2026年11月6日-16",
-        "tags": [
-          "自動運転",
-          "タクシー"
-        ],
-        "time": "",
-        "title": "ウェイモ、2027年に都内で自動運転ロボットタクシーを商業運行　段階的に100台規模",
-        "url": "https://www.netdenjd.com/archives/696347",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年11月5日",
-    "fetched_at": "01:20",
-    "scanned": 91,
-    "articles": [
-      {
-        "id": "2026年11月5日-1",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "国交省、自動運転「レベル2＋＋」認定制度案作成で会議体発足　2027年10月の申請受け付け開始へ",
-        "url": "https://www.netdenjd.com/archives/708428",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-2",
-        "tags": [
-          "オートバックス"
-        ],
-        "time": "",
-        "title": "オートバックスセブン、整備事業者のM＆Aで成長機会提供　併走して経営、人的基盤さらに伸ばす",
-        "url": "https://www.netdenjd.com/archives/707567",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-3",
-        "tags": [
-          "リース",
-          "三菱オートリース"
-        ],
-        "time": "",
-        "title": "三菱オートリースがEVと関連サービスのイベント、国産と輸入車の11ブランド出展",
-        "url": "https://www.netdenjd.com/archives/708332",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-4",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "〈中古車のツボ〉AAの落札価格に一服感　新車回復で出品拡大　輸出業者が仕入れ手控え",
-        "url": "https://www.netdenjd.com/archives/707701",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-5",
-        "tags": [
-          "ウィーカーズ"
-        ],
-        "time": "",
-        "title": "ウィーカーズ、12月から自賠責保険の取り扱い開始　まずは関東5店舗で　任意保険は「ほけんの窓口」で継続",
-        "url": "https://www.netdenjd.com/archives/708177",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-6",
-        "tags": [
-          "タクシー"
-        ],
-        "time": "",
-        "title": "トヨタとウェイモ、業界トップ2社がタッグ　国産ロボタクシーは世界に普及するか",
-        "url": "https://www.netdenjd.com/archives/707442",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-7",
-        "tags": [
-          "タクシー"
-        ],
-        "time": "",
-        "title": "トヨタ、ウェイモの無人タクシーを生産開始　国内運行は2027年　bZ4Xベースに右ハンドル地域に順次展開",
-        "url": "https://www.netdenjd.com/archives/707298",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-8",
-        "tags": [
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "ブロードリーフ、BtoBの部品ネットでJTPの大型車リサイクル品　調達先多様化で利便性向上",
-        "url": "https://www.netdenjd.com/archives/708122",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-9",
-        "tags": [
-          "リース"
-        ],
-        "time": "",
-        "title": "日産・福島日産・損保ジャパンなど6社、福島で中古EVの資源循環で連携　リース満了後に蓄電池として地域で再利用",
-        "url": "https://www.netdenjd.com/archives/708147",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-10",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "〈会見概要〉自工会記者会見　自動運転での協調へ「技術は世界で負けていない」",
-        "url": "https://www.netdenjd.com/archives/697868",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-11",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "ホンダカーズ浜松、カーズ袋井を譲り受けて「袋井川井店」に　新車販売や経営基盤の強化に力",
-        "url": "https://www.netdenjd.com/archives/708251",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-12",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月の国内新車販売、3.4％減で7カ月ぶり減少　登録車プラスも新商品少ない軽自動車が落ち込み",
-        "url": "https://www.netdenjd.com/archives/708103",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-13",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "連載「ITSの現在地」（上）自動運転で変わる役割　自律型の限界を補完する協調領域に",
-        "url": "https://www.netdenjd.com/archives/708119",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-14",
-        "tags": [
-          "自動運転",
-          "タクシー"
-        ],
-        "time": "",
-        "title": "日産、自動運転タクシー実証へ「緑ナンバー」取得　レベル2＋＋は軽自動車にも　「安心感」で中国勢と差別化",
-        "url": "https://www.netdenjd.com/archives/706804",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月5日-15",
         "tags": [
           "自動運転",
           "タクシー"

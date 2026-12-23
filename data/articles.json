@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026年12月23日",
+    "fetched_at": "01:05",
+    "scanned": 105,
+    "articles": [
+      {
+        "id": "2026年12月23日-1",
+        "tags": [
+          "リース",
+          "ナルネット"
+        ],
+        "time": "",
+        "title": "ナルネットコミュニケーションズ、リース車両の整備委託の待ち時間が5年間で1.5倍　受け入れ能力に上限も",
+        "url": "https://www.netdenjd.com/archives/717928",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-2",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "2026年11月の欧州新車販売、7.3％増で10カ月連続プラス　EVがパワトレ別で最多に　欧州自動車工業会",
+        "url": "https://www.netdenjd.com/archives/720764",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-3",
+        "tags": [
+          "オートバックス"
+        ],
+        "time": "",
+        "title": "チェリーやオートバックスセブンなどのEMT、初期販売店と契約締結　2027年に軽EV発売",
+        "url": "https://www.netdenjd.com/archives/720748",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-4",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "NTT西日本、宮崎県西都市で自動運転バスの遠隔監視・操作技術を実証　先進的な通信技術組み合わせ",
+        "url": "https://www.netdenjd.com/archives/719043",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-5",
+        "tags": [
+          "リサイクル"
+        ],
+        "time": "",
+        "title": "NPO法人JARA、アジア自動車環境フォーラムで連携強化呼び掛け　リサイクルの知見を世界に発信",
+        "url": "https://www.netdenjd.com/archives/716932",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-6",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "KPMGのグローバル自動車業界と国内消費者調査、中国企業への脅威強い日本　ロボタクシー普及で車離れは鮮明に",
+        "url": "https://www.netdenjd.com/archives/719567",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-7",
+        "tags": [
+          "デンソー"
+        ],
+        "time": "",
+        "title": "〈人事・組織〉デンソー（2026/12/1）",
+        "url": "https://www.netdenjd.com/archives/719394",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月23日-8",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "2026年11月度全道管内別ディーラー別新車登録・届出台数(カッコ内前年同月比％) ※札幌管内ホンダ系・スズキ系の登録台数は自販連正会員分",
+        "url": "https://www.netdenjd.com/archives/719549",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月22日",
     "fetched_at": "02:34",
     "scanned": 102,
@@ -2474,174 +2562,6 @@
       },
       {
         "id": "2026年11月12日-12",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月の新車販売ランキング、ヤリスが12カ月ぶり首位　軽トップは6カ月連続でN-BOX",
-        "url": "https://www.netdenjd.com/archives/708834",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年11月11日",
-    "fetched_at": "01:04",
-    "scanned": 96,
-    "articles": [
-      {
-        "id": "2026年11月11日-1",
-        "tags": [
-          "リース",
-          "日本カーソリューションズ"
-        ],
-        "time": "",
-        "title": "日本カーソリューションズ、ホンダ二輪・新宿と電動二輪車で協業　レンタルきっかけにリース獲得へ",
-        "url": "https://www.netdenjd.com/archives/709881",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-2",
-        "tags": [
-          "オートバックス"
-        ],
-        "time": "",
-        "title": "オートバックスセブン、整備事業者のM＆Aで成長機会提供　併走して経営、人的基盤さらに伸ばす",
-        "url": "https://www.netdenjd.com/archives/707567",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-3",
-        "tags": [
-          "タクシー"
-        ],
-        "time": "",
-        "title": "国交省、ロボタクシー普及でシステムベンダーもリコール対象に　行政処分や事故報告義務付けなどを検討",
-        "url": "https://www.netdenjd.com/archives/709078",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-4",
-        "tags": [
-          "リース"
-        ],
-        "time": "",
-        "title": "〈人事・組織〉JA三井リース（2026/11/1）",
-        "url": "https://www.netdenjd.com/archives/709955",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-5",
-        "tags": [
-          "バッテリー"
-        ],
-        "time": "",
-        "title": "J-MAX、バッテリーケースなど手掛ける中国子会社を完全子会社化　電動車向け事業強化",
-        "url": "https://www.netdenjd.com/archives/709904",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-6",
-        "tags": [
-          "オートバックス"
-        ],
-        "time": "",
-        "title": "オートバックスセブン、札幌にコーティング専門店オープン　北海道で初",
-        "url": "https://www.netdenjd.com/archives/708593",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-7",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "オムロン、信号情報連携の運転支援システムを横浜市で実証　自動運転技術を応用",
-        "url": "https://www.netdenjd.com/archives/709130",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-8",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "KDDIなど9者、自動運転車の遠隔監視映像を高品質で伝送する技術を塩尻市で実証",
-        "url": "https://www.netdenjd.com/archives/708916",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-9",
-        "tags": [
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "ブロードリーフ、BtoBの部品ネットでJTPの大型車リサイクル品　調達先多様化で利便性向上",
-        "url": "https://www.netdenjd.com/archives/708122",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-10",
-        "tags": [
-          "リース"
-        ],
-        "time": "",
-        "title": "日産・福島日産・損保ジャパンなど6社、福島で中古EVの資源循環で連携　リース満了後に蓄電池として地域で再利用",
-        "url": "https://www.netdenjd.com/archives/708147",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-11",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "10月の道内新車販売は4.6％減　7カ月ぶりマイナス",
-        "url": "https://www.netdenjd.com/archives/709030",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-12",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "〈2026年10月の国内新車販売台数とブランド別シェア〉",
-        "url": "https://www.netdenjd.com/archives/708849",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-13",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月中部地区新車販売、半年ぶりに全7県で前年割れ",
-        "url": "https://www.netdenjd.com/archives/709704",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-14",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "四国の2026年10月新車販売、前年同月比4.8％減　7カ月ぶりマイナス",
-        "url": "https://www.netdenjd.com/archives/709053",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-15",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月の国内新車販売、3.4％減で7カ月ぶり減少　登録車プラスも新商品少ない軽自動車が落ち込み",
-        "url": "https://www.netdenjd.com/archives/708103",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月11日-16",
         "tags": [
           "新車"
         ],

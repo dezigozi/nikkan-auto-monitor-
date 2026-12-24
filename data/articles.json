@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026年12月24日",
+    "fetched_at": "01:12",
+    "scanned": 101,
+    "articles": [
+      {
+        "id": "2026年12月24日-1",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈回顧2026〉2026年国内新車販売、2年連続増加の公算大　登録車の年300万台難しく　27年は上振れ材料乏しい",
+        "url": "https://www.netdenjd.com/archives/719816",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-2",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "国交省、交通空白解消へ来夏めどに次期方針　自動運転社会への移行を見据え",
+        "url": "https://www.netdenjd.com/archives/721073",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-3",
+        "tags": [
+          "カーナビ"
+        ],
+        "time": "",
+        "title": "2026年12月のカーAVC機器国内出荷額、6カ月ぶりに減少　カーナビは3カ月連続でプラス",
+        "url": "https://www.netdenjd.com/archives/721019",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-4",
+        "tags": [
+          "バッテリー"
+        ],
+        "time": "",
+        "title": "〈語録〉ジーエス・ユアサバッテリー　酒見升久社長",
+        "url": "https://www.netdenjd.com/archives/720989",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-5",
+        "tags": [
+          "自動運転"
+        ],
+        "time": "",
+        "title": "NTT西日本、宮崎県西都市で自動運転バスの遠隔監視・操作技術を実証　先進的な通信技術組み合わせ",
+        "url": "https://www.netdenjd.com/archives/719043",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-6",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "大阪トヨペットグループ2販社の2026年4～9月期決算、ともに増収増益　新車供給の回復などで",
+        "url": "https://www.netdenjd.com/archives/719844",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-7",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "KPMGのグローバル自動車業界と国内消費者調査、中国企業への脅威強い日本　ロボタクシー普及で車離れは鮮明に",
+        "url": "https://www.netdenjd.com/archives/719567",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-8",
+        "tags": [
+          "デンソー"
+        ],
+        "time": "",
+        "title": "〈人事・組織〉デンソー（2026/12/1）",
+        "url": "https://www.netdenjd.com/archives/719394",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-9",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "香川トヨタ、2030年度までに新車の直販比率を80％に高める目標設定",
+        "url": "https://www.netdenjd.com/archives/719703",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月24日-10",
+        "tags": [
+          "オートバックス"
+        ],
+        "time": "",
+        "title": "チェリーやオートバックスセブンなどのEMT、初期販売店と契約締結　2027年に軽EV発売",
+        "url": "https://www.netdenjd.com/archives/720748",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月23日",
     "fetched_at": "01:05",
     "scanned": 105,
@@ -2435,133 +2542,6 @@
       },
       {
         "id": "2026年11月13日-10",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月の新車販売ランキング、ヤリスが12カ月ぶり首位　軽トップは6カ月連続でN-BOX",
-        "url": "https://www.netdenjd.com/archives/708834",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年11月12日",
-    "fetched_at": "02:08",
-    "scanned": 101,
-    "articles": [
-      {
-        "id": "2026年11月12日-1",
-        "tags": [
-          "バッテリー"
-        ],
-        "time": "",
-        "title": "日本総研、一般社団法人「EV電池スマートユーザー推進協議会」を設立　EVバッテリーの循環促進に力",
-        "url": "https://www.netdenjd.com/archives/710124",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-2",
-        "tags": [
-          "タクシー"
-        ],
-        "time": "",
-        "title": "国交省、ロボタクシー普及でシステムベンダーもリコール対象に　行政処分や事故報告義務付けなどを検討",
-        "url": "https://www.netdenjd.com/archives/709078",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-3",
-        "tags": [
-          "自動運転"
-        ],
-        "time": "",
-        "title": "ティアフォー、地図やセンサーの有無に対応するE2E自動運転技術を開発　オープンソースで公開",
-        "url": "https://www.netdenjd.com/archives/710163",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-4",
-        "tags": [
-          "オートバックス"
-        ],
-        "time": "",
-        "title": "オートバックスセブン、近江八幡店をリニューアル　商業施設内に移転",
-        "url": "https://www.netdenjd.com/archives/710128",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-5",
-        "tags": [
-          "オートバックス"
-        ],
-        "time": "",
-        "title": "オートバックスセブン、札幌にコーティング専門店オープン　北海道で初",
-        "url": "https://www.netdenjd.com/archives/708593",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-6",
-        "tags": [
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "ブロードリーフ、BtoBの部品ネットでJTPの大型車リサイクル品　調達先多様化で利便性向上",
-        "url": "https://www.netdenjd.com/archives/708122",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-7",
-        "tags": [
-          "リース"
-        ],
-        "time": "",
-        "title": "〈人事・組織〉JA三井リース（2026/11/1）",
-        "url": "https://www.netdenjd.com/archives/709955",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-8",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "〈2026年10月の国内新車販売台数とブランド別シェア〉",
-        "url": "https://www.netdenjd.com/archives/708849",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-9",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "山梨県の2026年10月新車販売、3カ月ぶりプラス",
-        "url": "https://www.netdenjd.com/archives/709381",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-10",
-        "tags": [
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "自動車リサイクルのKMI、SDGSつながるマルシェに出展",
-        "url": "https://www.netdenjd.com/archives/709901",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-11",
-        "tags": [
-          "リサイクル"
-        ],
-        "time": "",
-        "title": "山形県自動車販売店リサイクルセンター　ジオポリマーコンクリート　廃自動車ガラスを活用　資源循環目指し",
-        "url": "https://www.netdenjd.com/archives/709526",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月12日-12",
         "tags": [
           "新車"
         ],

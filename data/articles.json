@@ -1,5 +1,72 @@
 [
   {
+    "date": "2026年12月28日",
+    "fetched_at": "00:40",
+    "scanned": 92,
+    "articles": [
+      {
+        "id": "2026年12月28日-1",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈回顧2026〉2026年国内新車販売、2年連続増加の公算大　登録車の年300万台難しく　27年は上振れ材料乏しい",
+        "url": "https://www.netdenjd.com/archives/719816",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月28日-2",
+        "tags": [
+          "バッテリー"
+        ],
+        "time": "",
+        "title": "〈語録〉ジーエス・ユアサバッテリー　酒見升久社長",
+        "url": "https://www.netdenjd.com/archives/720989",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月28日-3",
+        "tags": [
+          "ウィーカーズ"
+        ],
+        "time": "",
+        "title": "ウィーカーズ、採用サイトで新コンテンツ公開　顧客と接点がない職種も紹介",
+        "url": "https://www.netdenjd.com/archives/721339",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月28日-4",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "KPMGのグローバル自動車業界と国内消費者調査、中国企業への脅威強い日本　ロボタクシー普及で車離れは鮮明に",
+        "url": "https://www.netdenjd.com/archives/719567",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月28日-5",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "奈良トヨタの2026年4～9期決算、増収増益に　車両供給が安定し新車販売を後押し",
+        "url": "https://www.netdenjd.com/archives/720930",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月28日-6",
+        "tags": [
+          "デンソー"
+        ],
+        "time": "",
+        "title": "デンソー所属のアスリートが愛知・半田署の1日警察署長、交通安全呼び掛け",
+        "url": "https://www.netdenjd.com/archives/721419",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月25日",
     "fetched_at": "01:06",
     "scanned": 98,
@@ -2440,84 +2507,6 @@
         "time": "",
         "title": "長野県の2026年10月の新車販売、2カ月ぶりマイナス",
         "url": "https://www.netdenjd.com/archives/710327",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年11月16日",
-    "fetched_at": "00:47",
-    "scanned": 93,
-    "articles": [
-      {
-        "id": "2026年11月16日-1",
-        "tags": [
-          "リース",
-          "三菱オートリース"
-        ],
-        "time": "",
-        "title": "三菱オートリース、協力工場の新組織発足　都内で第1回総会",
-        "url": "https://www.netdenjd.com/archives/710678",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月16日-2",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月の中古車登録・届け出台数、2カ月連続マイナス　コロナ禍以降の新車供給不足で高年式車が減少",
-        "url": "https://www.netdenjd.com/archives/710395",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月16日-3",
-        "tags": [
-          "リース"
-        ],
-        "time": "",
-        "title": "〈人事・組織〉JA三井リース（2026/11/1）",
-        "url": "https://www.netdenjd.com/archives/709955",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月16日-4",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "〈2026年10月の国内新車販売台数とブランド別シェア〉",
-        "url": "https://www.netdenjd.com/archives/708849",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月16日-5",
-        "tags": [
-          "ロータス"
-        ],
-        "time": "",
-        "title": "全日本ロータス同友会静岡県支部が献血活動、県内3地区で計198人が協力",
-        "url": "https://www.netdenjd.com/archives/710528",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月16日-6",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "九州・沖縄地区の2026年10月新車販売、前年同月比8.3％減　2カ月ぶり前年割れ",
-        "url": "https://www.netdenjd.com/archives/710081",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月16日-7",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "2026年10月の新車販売ランキング、ヤリスが12カ月ぶり首位　軽トップは6カ月連続でN-BOX",
-        "url": "https://www.netdenjd.com/archives/708834",
         "summary": ""
       }
     ]

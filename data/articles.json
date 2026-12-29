@@ -1,5 +1,72 @@
 [
   {
+    "date": "2026年12月29日",
+    "fetched_at": "03:30",
+    "scanned": 91,
+    "articles": [
+      {
+        "id": "2026年12月29日-1",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈回顧2026〉2026年国内新車販売、2年連続増加の公算大　登録車の年300万台難しく　27年は上振れ材料乏しい",
+        "url": "https://www.netdenjd.com/archives/719816",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月29日-2",
+        "tags": [
+          "バッテリー"
+        ],
+        "time": "",
+        "title": "〈語録〉ジーエス・ユアサバッテリー　酒見升久社長",
+        "url": "https://www.netdenjd.com/archives/720989",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月29日-3",
+        "tags": [
+          "ウィーカーズ"
+        ],
+        "time": "",
+        "title": "ウィーカーズ、採用サイトで新コンテンツ公開　顧客と接点がない職種も紹介",
+        "url": "https://www.netdenjd.com/archives/721339",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月29日-4",
+        "tags": [
+          "タクシー"
+        ],
+        "time": "",
+        "title": "KPMGのグローバル自動車業界と国内消費者調査、中国企業への脅威強い日本　ロボタクシー普及で車離れは鮮明に",
+        "url": "https://www.netdenjd.com/archives/719567",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月29日-5",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "奈良トヨタの2026年4～9期決算、増収増益に　車両供給が安定し新車販売を後押し",
+        "url": "https://www.netdenjd.com/archives/720930",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月29日-6",
+        "tags": [
+          "デンソー"
+        ],
+        "time": "",
+        "title": "デンソー所属のアスリートが愛知・半田署の1日警察署長、交通安全呼び掛け",
+        "url": "https://www.netdenjd.com/archives/721419",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月28日",
     "fetched_at": "00:40",
     "scanned": 92,
@@ -2450,63 +2517,6 @@
         "time": "",
         "title": "千葉県の2026年10月新車販売、4.5％増の1万8183台",
         "url": "https://www.netdenjd.com/archives/710775",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年11月17日",
-    "fetched_at": "03:27",
-    "scanned": 96,
-    "articles": [
-      {
-        "id": "2026年11月17日-1",
-        "tags": [
-          "デンソー"
-        ],
-        "time": "",
-        "title": "豊田通商、子会社にデンソーが出資　車載ソフトウエア事業で協業",
-        "url": "https://www.netdenjd.com/archives/710856",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月17日-2",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "自販連山口、「やまぐち！新車ディーラーわいわい中古車フェア」開催　幅広いラインアップの710台がずらり",
-        "url": "https://www.netdenjd.com/archives/710491",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月17日-3",
-        "tags": [
-          "リース"
-        ],
-        "time": "",
-        "title": "〈人事・組織〉JA三井リース（2026/11/1）",
-        "url": "https://www.netdenjd.com/archives/709955",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月17日-4",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "〈2026年10月の国内新車販売台数とブランド別シェア〉",
-        "url": "https://www.netdenjd.com/archives/708849",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月17日-5",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "長野県の2026年10月の新車販売、2カ月ぶりマイナス",
-        "url": "https://www.netdenjd.com/archives/710327",
         "summary": ""
       }
     ]

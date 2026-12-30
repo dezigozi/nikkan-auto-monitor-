@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026年12月30日",
+    "fetched_at": "01:46",
+    "scanned": 94,
+    "articles": [
+      {
+        "id": "2026年12月30日-1",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "〈回顧2026〉2026年国内新車販売、2年連続増加の公算大　登録車の年300万台難しく　27年は上振れ材料乏しい",
+        "url": "https://www.netdenjd.com/archives/719816",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月30日-2",
+        "tags": [
+          "バッテリー"
+        ],
+        "time": "",
+        "title": "〈語録〉ジーエス・ユアサバッテリー　酒見升久社長",
+        "url": "https://www.netdenjd.com/archives/720989",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月30日-3",
+        "tags": [
+          "ウィーカーズ"
+        ],
+        "time": "",
+        "title": "ウィーカーズ、採用サイトで新コンテンツ公開　顧客と接点がない職種も紹介",
+        "url": "https://www.netdenjd.com/archives/721339",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月30日-4",
+        "tags": [
+          "新車"
+        ],
+        "time": "",
+        "title": "奈良トヨタの2026年4～9期決算、増収増益に　車両供給が安定し新車販売を後押し",
+        "url": "https://www.netdenjd.com/archives/720930",
+        "summary": ""
+      },
+      {
+        "id": "2026年12月30日-5",
+        "tags": [
+          "デンソー"
+        ],
+        "time": "",
+        "title": "デンソー所属のアスリートが愛知・半田署の1日警察署長、交通安全呼び掛け",
+        "url": "https://www.netdenjd.com/archives/721419",
+        "summary": ""
+      }
+    ]
+  },
+  {
     "date": "2026年12月29日",
     "fetched_at": "03:30",
     "scanned": 91,
@@ -2490,33 +2547,6 @@
         "time": "",
         "title": "福島県自動車リサイクル協同組合が「フロン類・エアバッグ類適正処理講習会」開催",
         "url": "https://www.netdenjd.com/archives/711682",
-        "summary": ""
-      }
-    ]
-  },
-  {
-    "date": "2026年11月18日",
-    "fetched_at": "02:45",
-    "scanned": 95,
-    "articles": [
-      {
-        "id": "2026年11月18日-1",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "〈2026年10月の国内新車販売台数とブランド別シェア〉",
-        "url": "https://www.netdenjd.com/archives/708849",
-        "summary": ""
-      },
-      {
-        "id": "2026年11月18日-2",
-        "tags": [
-          "新車"
-        ],
-        "time": "",
-        "title": "千葉県の2026年10月新車販売、4.5％増の1万8183台",
-        "url": "https://www.netdenjd.com/archives/710775",
         "summary": ""
       }
     ]
